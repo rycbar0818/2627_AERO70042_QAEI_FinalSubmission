@@ -1,0 +1,163 @@
+# QAEI 2026 coursework - Legacy airline: A321neo (2 x PW1100G), LHR <-> BOS
+# Method: BASIC (all four sets)
+# One round trip per day = 730.5 flights per year; load factor 80%
+# Generated 2026-12-10 17:22 by main.py
+# GEOS-Chem: case = atlantic_data_v2.npz, baseline = base_data_v2.npz [real]
+# Grid: grid read from c48_grid.nc4
+# Population: population from Population_2015_c48.nc (variable 'pop')
+# SAF scenario: 100% SAF blend (1 = full switch, as in the spec)
+
+[BAU]
+# Set 1 - emissions (cruise only, one year)
+Fuel burn                                                        1.0664e+07  kg fuel
+CO2 emissions                                                    3.3697e+07  kg CO2
+NOx emissions (NO2 mass basis)                                   1.4915e+05  kg NOx
+nvPM number emissions                                            1.8752e+21  particles
+nvPM mass emissions                                              6.9513e+01  kg
+SO2 emissions                                                    1.2540e+04  kg SO2
+# Set 2 - composition
+NOx scale factor k (airline NOx / 28.1 Gg)                       5.3078e-03  -
+Total change in global ozone                                     3.6576e-04  Tg O3
+Mean change in ozone column                                      3.3443e-02  mDU
+Population-weighted change in surface ozone                      4.1305e-05  ppbv
+Population-weighted change in surface PM2.5                      4.2643e-03  ng m-3
+Area-weighted change in surface ozone                            2.8053e-02  pptv
+Area-weighted change in surface PM2.5                            3.3742e-04  ng m-3
+# Set 3 - contrails
+Annual contrail energy forcing                                  -4.8733e+15  J
+Mean contrail energy forcing per flight                         -6.6712e+12  J
+Mean contrail energy forcing per km flown                       -1.2909e+09  J km-1
+Flights producing a net warming contrail                              41.64  %
+Flights producing a net cooling contrail                              52.05  %
+Flights producing no contrail forcing                                  6.30  %
+# Set 4 - climate and health
+Climate impact of CO2                                            3.3697e+04  t CO2-eq
+Climate impact of NOx (GWP100 = 34.7)                            5.1755e+03  t CO2-eq
+Climate impact of NOx and CO2                                    3.8873e+04  t CO2-eq
+Climate impact of contrails (GWP100, ERF/RF = 0.42)             -1.4452e+03  t CO2-eq
+Ozone mortalities worldwide                                      1.4135e+00  deaths per year
+PM2.5 mortalities worldwide                                      1.5831e+00  deaths per year
+# Set 4 - valuation (USD2024; SCC 226 USD/t, VSL 12.93 M USD)
+Monetary value: climate - CO2                                    7.6156e+06  USD
+Monetary value: climate - NOx                                    1.1697e+06  USD
+Monetary value: climate - contrails                             -3.2661e+05  USD
+Monetary value: air quality - ozone                              1.8279e+07  USD
+Monetary value: air quality - PM2.5                              2.0473e+07  USD
+Monetary value: climate subtotal                                 8.4586e+06  USD
+Monetary value: air quality subtotal                             3.8752e+07  USD
+Monetary value: TOTAL environmental impact                       4.7210e+07  USD
+Environmental cost per available seat-km                         5.9876e-02  USD per ASK
+Share of environmental cost from climate                               17.9  %
+Fuel cost (cruise fuel, for reference)                           8.2110e+06  USD
+
+[SAF]
+# Set 1 - emissions (cruise only, one year)
+Fuel burn                                                        1.0664e+07  kg fuel
+CO2 emissions                                                    3.3697e+07  kg CO2
+NOx emissions (NO2 mass basis)                                   1.4169e+05  kg NOx
+nvPM number emissions                                            9.3760e+20  particles
+nvPM mass emissions                                              3.4757e+01  kg
+SO2 emissions                                                    0.0000e+00  kg SO2
+# Set 2 - composition
+NOx scale factor k (airline NOx / 28.1 Gg)                       5.0424e-03  -
+Total change in global ozone                                     3.4748e-04  Tg O3
+Mean change in ozone column                                      3.1771e-02  mDU
+Population-weighted change in surface ozone                      3.9240e-05  ppbv
+Population-weighted change in surface PM2.5                      4.0511e-03  ng m-3
+Area-weighted change in surface ozone                            2.6650e-02  pptv
+Area-weighted change in surface PM2.5                            3.2055e-04  ng m-3
+# Set 3 - contrails
+Annual contrail energy forcing                                  -3.6156e+15  J
+Mean contrail energy forcing per flight                         -4.9495e+12  J
+Mean contrail energy forcing per km flown                       -9.5772e+08  J km-1
+Flights producing a net warming contrail                              41.64  %
+Flights producing a net cooling contrail                              52.05  %
+Flights producing no contrail forcing                                  6.30  %
+# Set 4 - climate and health
+Climate impact of CO2                                            3.3697e+04  t CO2-eq
+Climate impact of NOx (GWP100 = 34.7)                            4.9167e+03  t CO2-eq
+Climate impact of NOx and CO2                                    3.8614e+04  t CO2-eq
+Climate impact of contrails (GWP100, ERF/RF = 0.42)             -1.0722e+03  t CO2-eq
+Ozone mortalities worldwide                                      1.3428e+00  deaths per year
+PM2.5 mortalities worldwide                                      1.5040e+00  deaths per year
+# Set 4 - valuation (USD2024; SCC 226 USD/t, VSL 12.93 M USD)
+Monetary value: climate - CO2                                    7.6156e+06  USD
+Monetary value: climate - NOx                                    1.1112e+06  USD
+Monetary value: climate - contrails                             -2.4232e+05  USD
+Monetary value: air quality - ozone                              1.7365e+07  USD
+Monetary value: air quality - PM2.5                              1.9449e+07  USD
+Monetary value: climate subtotal                                 8.4844e+06  USD
+Monetary value: air quality subtotal                             3.6814e+07  USD
+Monetary value: TOTAL environmental impact                       4.5298e+07  USD
+Environmental cost per available seat-km                         5.7451e-02  USD per ASK
+Share of environmental cost from climate                               18.7  %
+Fuel cost (cruise fuel, for reference)                           1.6422e+07  USD
+
+[SAF minus BAU]
+# negative change = SAF reduces that damage
+Change in damage: CO2                                            0.0000e+00  USD
+Change in damage: NOx                                           -5.8483e+04  USD
+Change in damage: contrails                                      8.4293e+04  USD
+Change in damage: ozone                                         -9.1395e+05  USD
+Change in damage: PM2.5                                         -1.0236e+06  USD
+Change in damage: TOTAL                                         -1.9118e+06  USD
+Contrail EF scaling applied for SAF                                   0.742  -
+Avoided environmental damage with SAF                            1.9118e+06  USD
+Extra fuel cost of SAF                                           8.2110e+06  USD
+Net benefit of SAF (avoided damage - extra cost)                -6.2992e+06  USD
+Benefit-cost ratio of SAF                                            0.2328  -
+# discount-rate sensitivity (EPA 2023 SC-CO2 at 2.5 / 2.0 / 1.5 %)
+Net benefit of SAF, SCC 143 USD/t (2.5%)                        -6.2897e+06  USD
+Net benefit of SAF, SCC 226 USD/t (2.0%)                        -6.2992e+06  USD
+Net benefit of SAF, SCC 404 USD/t (1.5%)                        -6.3196e+06  USD
+
+[Basic method details, per one-way flight]
+Great-circle distance                                                5239.6  km
+Cruise true airspeed                                                  230.2  m s-1
+Cruise time                                                           6.324  h
+Mass at end of cruise (OEW + payload + reserve)                       66580  kg
+Cruise fuel burn (Breguet)                                          14597.7  kg
+Mean cruise fuel flow per engine                                     0.3206  kg s-1
+Cruise EI NOx (BFFM2)                                                13.987  g kg-1
+Cruise EI nvPM mass (BFFM2-style)                                     6.519  mg kg-1
+Cruise EI nvPM number (BFFM2-style)                              1.7585e+14  kg-1
+NOx per flight                                                        204.2  kg
+# LTO cycle for reference only (not in the totals above, which are cruise only)
+LTO fuel per flight (ICAO times)                                      750.2  kg
+LTO NOx per flight                                                    10.57  kg
+
+[SAF blend sweep]
+# each SAF effect scaled linearly with the blend fraction (contrails by the power law)
+#  blend  avoided USD extra fuel USD      net USD     BCR deaths avoided  climate tCO2e
+      2%   3.8511e+04     1.6422e+05  -1.2571e+05  0.2345         0.0030           +1.1
+     10%   1.9247e+05     8.2110e+05  -6.2863e+05  0.2344         0.0150           +5.7
+     25%   4.8076e+05     2.0528e+06  -1.5720e+06  0.2342         0.0375          +16.1
+     50%   9.5997e+05     4.1055e+06  -3.1455e+06  0.2338         0.0749          +39.0
+    100%   1.9118e+06     8.2110e+06  -6.2992e+06  0.2328         0.1498         +114.2
+
+[Regulatory minimum SAF: UK SAF Mandate]
+# blend applied to fuel uplifted at LHR only (50% of the airline's fuel)
+# 'change' columns are scenario minus BAU
+# 2025: 2% obligation -> 1.0% of the airline's annual fuel is SAF
+2025 CO2 emissions (change)                                      0.0000e+00  kg CO2
+2025 NOx emissions (change)                                     -7.4575e+01  kg NOx
+2025 nvPM number emissions (change)                             -9.3760e+18  particles
+2025 SO2 emissions (change)                                     -1.2540e+02  kg SO2
+2025 Deaths (change)                                                -0.0015  deaths per year
+2025 Climate impact incl. contrails (change)                           +0.5  t CO2-eq
+2025 Avoided environmental damage                                1.9256e+04  USD
+2025 Extra fuel cost                                             8.2110e+04  USD
+2025 Net benefit                                                -6.2854e+04  USD
+2025 Benefit-cost ratio                                              0.2345  -
+# 2030: 10% obligation -> 5.0% of the airline's annual fuel is SAF
+2030 CO2 emissions (change)                                      0.0000e+00  kg CO2
+2030 NOx emissions (change)                                     -3.7287e+02  kg NOx
+2030 nvPM number emissions (change)                             -4.6880e+19  particles
+2030 SO2 emissions (change)                                     -6.2702e+02  kg SO2
+2030 Deaths (change)                                                -0.0075  deaths per year
+2030 Climate impact incl. contrails (change)                           +2.7  t CO2-eq
+2030 Avoided environmental damage                                9.6261e+04  USD
+2030 Extra fuel cost                                             4.1055e+05  USD
+2030 Net benefit                                                -3.1429e+05  USD
+2030 Benefit-cost ratio                                              0.2345  -
+

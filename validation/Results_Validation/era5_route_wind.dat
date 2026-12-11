@@ -1,0 +1,12 @@
+# ERA5 2019 wind on the LHR-BOS great circle at FL370 (log-p interpolation 225-200 hPa)
+# 1337 times, 365 days, 2019-01-01T09:00 to 2019-12-31T18:00
+Annual mean zonal wind (westerly)            25.3  m s-1
+Annual mean along-track wind (eastbound)     24.5  m s-1
+Day-to-day SD of along-track wind            11.4  m s-1
+5-95 % of daily along-track wind        7.7 to 42.9  m s-1
+# monthly mean along-track wind (m s-1), Jan..Dec
+31.1 24.6 31.4 19.1 15.4 12.8 19.2 23.8 26.0 23.5 33.1 26.6
+DJF mean along-track wind                27.5  m s-1
+MAM mean along-track wind                22.6  m s-1
+JJA mean along-track wind                18.7  m s-1
+SON mean along-track wind                27.5  m s-1

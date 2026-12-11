@@ -1,0 +1,15 @@
+# conda env create -f environment.yml && conda activate qaei
+name: qaei
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - xarray
+  - netCDF4
+  - pandas
+  - matplotlib
+  - cartopy
+  - pycontrails
+  - tqdm
