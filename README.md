@@ -21,6 +21,18 @@ spec's full switch). Every SAF effect scales linearly with F (contrails by the s
 It also has a `[Regulatory minimum SAF: UK SAF Mandate]` block: the 2025 (2 %) and 2030 (10 %)
 obligations applied to LHR uplift only (half the fuel), set in `config.py` (`SAF_UK_MANDATE`, `SAF_UK_UPLIFT_SHARE`).
 
+
+## Data
+
+The input data are not included in this repository. Use the QAEI 2026 coursework input
+data from CANVAS / Google Drive and pass its top folder as `path/to/data`:
+
+    path/to/data/
+    ├── GC_Output/        GEOS-Chem outputs, population, C48 grid
+    ├── QAEI_Contrails/   ATLANTIC_01.npz … ATLANTIC_12.npz
+    └── Emissions/        (not read; the airline's emissions are computed in the code)
+
+
 ## Files
 
 | File | Set | Tutorial routines |
